@@ -1,0 +1,13 @@
+<ul>
+{% for food in food %}
+    <li>
+        <a href="{{food.id}}">
+            {{food}}
+        </a>
+    </hr>
+         <a href="{% url "foods:Ditalse" food.id%}">
+            {{food}}
+        </a>
+    </li>
+{% endfor %}
+</ul>
