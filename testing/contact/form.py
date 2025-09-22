@@ -5,4 +5,4 @@ class ContactUs(forms.ModelForm):
 
     class Meta:
         model=Contact
-        fields = ["Name","Email","Subject","Message"]
+        fields = ["Name","Email","Subject","Message","Rate"]

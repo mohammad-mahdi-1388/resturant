@@ -4,10 +4,40 @@
     --light: #F1F8FF;
     --dark: #0F172B;
 }
+
+@font-face {
+    font-family: vazri-light;
+    src: url('../lib/fonts/Vazir/Vazir-Light.ttf');
+}
+@font-face {
+    font-family: vazir-regular;
+    src: url("../lib/fonts/Vazir/Vazir-Regular.ttf");
+}
+@font-face {
+    font-family: vazir-thin;
+    src: url("../lib/fonts/Vazir/Vazir-Thin.ttf");
+}
+@font-face {
+    font-family: vazir-medium;
+    src: url("../lib/fonts/Vazir/Vazir-Medium.ttf");
+
+}
+.font_vazir-medium{
+    font-family: vazir-medium;
+}
+.font_vazir-regular{
+    font-family: vazir-regular;
+}
+.font-vazir-light{
+    font-family: vazir-light;
+}
+.font-vazir-thin{
+    font-family: vazir-thin;
+}
+
 .ff-secondary {
     font-family: 'Pacifico', cursive;
 }
-
 .fw-medium {
     font-weight: 600 !important;
 }
@@ -15,6 +45,8 @@
 .fw-semi-bold {
     font-weight: 700 !important;
 }
+
+
 
 .back-to-top {
     position: fixed;
@@ -42,7 +74,7 @@
 
 /*** Button ***/
 .btn {
-    font-family: 'Nunito', sans-serif;
+    font-family: vazir-regular;
     font-weight: 500;
     text-transform: uppercase;
     transition: .5s;
@@ -80,9 +112,9 @@
 }
 .btn.custom-btn {
     padding: 12px 25px;
-    font-family: 'Nunito', sans-serif;
+    font-family: vazir-regular;
     font-size: 16px;
-    font-weight: 600;
+    /*font-weight: 600;*/
     color: #ffffff;
     background: #fbaf32;
     border: 2px solid #fbaf32;
@@ -230,8 +262,10 @@
 
 /*** Service ***/
 .service-item {
+    direction: rtl;
     box-shadow: 0 0 45px rgba(0, 0, 0, .08);
     transition: .5s;
+    height: 250px;
 }
 
 .service-item:hover {
@@ -943,4 +977,19 @@
 .search-input{
     position: absolute;
     padding-left: 35px;
+}
+.short-comment{
+  direction: rtl;
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-line-clamp: 1;   /* تعداد خطوط */
+  -webkit-box-orient: vertical;
+  text-overflow: ellipsis;
+}
+
+.col-lg-6{
+    direction:rtl
+}
+.dir-rtl{
+    direction: rtl;
 }

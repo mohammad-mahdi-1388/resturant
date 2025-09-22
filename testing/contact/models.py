@@ -15,4 +15,4 @@ class Contact(models.Model):
     Subject=models.CharField(_("عنوان"),max_length=100)
     Message=models.TextField(_("متن"))
     DateTime=models.DateTimeField(auto_now=False,auto_now_add=True)
-    Rate=models.IntegerField(_("امتیاز"),choices=choice)
+    Rate=models.IntegerField(_("امتیاز"),choices=choice ,default=1)

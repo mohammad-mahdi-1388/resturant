@@ -9,22 +9,21 @@
         </button>
         <div class="collapse navbar-collapse" id="navbarCollapse">
             <div class="navbar-nav ms-auto py-0 pe-4">
-                <a href="{% url "index:index" %}" class="nav-item nav-link">Home</a>
-                <a href="{% url 'about:about' %}" class="nav-item nav-link">About</a>
-                <a href="service.html" class="nav-item nav-link">Service</a>
-                <a href="{% url "foods:food_list" %}" class="nav-item nav-link ">Menu</a>
+                <a href="{% url "index:index" %}" class="nav-item nav-link">خانه</a>
+                <a href="{% url 'about:about' %}" class="nav-item nav-link">درباره ی ما</a>
+                <a href="service.html" class="nav-item nav-link">خدمات</a>
+                <a href="{% url "foods:food_list" %}" class="nav-item nav-link ">منو</a>
                 <div class="nav-item dropdown">
-                    <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Pages</a>
+                    <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">صفحات</a>
                     <div class="dropdown-menu m-0">
-                        <a href="{% url "booking:booking" %}" class="dropdown-item">Booking</a>                   
-                        <a href="{% url "blog:blog" %}" class="dropdown-item">Blogs</a>
-                        <a href="{% url 'team:team' %}" class="dropdown-item">Our Team</a>
-                        <a href="testimonial.html" class="dropdown-item">Testimonial</a>
+                        <a href="{% url "booking:booking" %}" class="dropdown-item">رزرو</a>
+                        <a href="{% url "blog:blog" %}" class="dropdown-item">بلاگ</a>
+                        <a href="{% url 'team:team' %}" class="dropdown-item">تیم ما</a>
                     </div>
                 </div>
-                <a href="{% url 'contact:contact' %}" class="nav-item nav-link">Contact</a>
+                <a href="{% url 'contact:contact' %}" class="nav-item nav-link">ارتباط با ما</a>
             </div>
-            <a href="{% url "booking:booking" %}" class="btn btn-primary py-2 px-4">Book A Table</a>
+            <a href="{% url "booking:booking" %}" class="btn btn-primary py-2 px-4">رزرو یک میز</a>
         </div>
     </nav>
 <!--end header-->

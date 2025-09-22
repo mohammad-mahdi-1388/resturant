@@ -2,6 +2,9 @@ from django.db import models
 from django.utils.translation import gettext as _
 
 # Create your models here.
+class ReservationManger(models.Manager):
+    def order(self, dateTime):
+        return self.order_by(dateTime)
 
 class Reservation(models.Model):
     Choses=[

@@ -9,7 +9,6 @@ def booking(request):
     if request.method=="POST":
         Form=BookingForm(request.POST)    
         if Form.is_valid():
-            print(request.POST['Other'])
             Form.save()
             
     else:

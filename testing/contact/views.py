@@ -1,6 +1,11 @@
+from os import access
+
 from django.shortcuts import render
 from .form import ContactUs
+
+
 # Create your views here.
+
 
 def contact_us(request):
     contact_form = ContactUs()

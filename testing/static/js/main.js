@@ -186,12 +186,14 @@ function submitForm(event) {
     var token = taget[0].value
     //#region if
     if (dateTime.split(" ")[2]) {
-        if (dateTime.split(" ")[2].toLowerCase() == "pm") {
+        if (dateTime.split(" ")[2].toLowerCase() === "pm") {
             var min = dateTime.split(" ")[1].split(":")[1]
             var hour = dateTime.split(" ")[1].split(":")[0]
 
             hour = parseInt(hour) + 12
-
+            if (hour >= 24){
+                hour="00"
+            }
             var clock = `${hour}:${min}`
             $(taget[3]).val(`${dateTime.split(" ")[0]} ${clock}`)
         }
