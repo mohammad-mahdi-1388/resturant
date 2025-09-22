@@ -4,47 +4,11 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="bf1bff2a-bafa-4999-a2c4-f19554830243" name="Changes" comment="add rate">
-      <change afterPath="$PROJECT_DIR$/testing/static/lib/fonts/vazir/Vazir-Black.ttf" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/testing/static/lib/fonts/vazir/Vazir-Bold.ttf" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/testing/static/lib/fonts/vazir/Vazir-Light.ttf" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/testing/static/lib/fonts/vazir/Vazir-Medium.ttf" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/testing/static/lib/fonts/vazir/Vazir-Regular.ttf" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/testing/static/lib/fonts/vazir/Vazir-Thin.ttf" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/testing/static/lib/fonts/vazir/Vazir-Variable.ttf" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/testing/team/migrations/0003_rename_datejoin_team_datejoined.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/testing/team/migrations/0004_remove_team_datejoined.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/testing/team/migrations/0005_team_datejoin.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/testing/team/migrations/0006_alter_team_datejoin.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+    <list default="true" id="bf1bff2a-bafa-4999-a2c4-f19554830243" name="Changes" comment="chane something">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/testing/about/templates/about/about.html" beforeDir="false" afterPath="$PROJECT_DIR$/testing/about/templates/about/about.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/testing/blog/templates/blog/blog.html" beforeDir="false" afterPath="$PROJECT_DIR$/testing/blog/templates/blog/blog.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/testing/blog/templates/blog/blog_deatel.html" beforeDir="false" afterPath="$PROJECT_DIR$/testing/blog/templates/blog/blog_deatel.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/testing/booking/admin.py" beforeDir="false" afterPath="$PROJECT_DIR$/testing/booking/admin.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/testing/booking/models.py" beforeDir="false" afterPath="$PROJECT_DIR$/testing/booking/models.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/testing/booking/templates/booking/booking.html" beforeDir="false" afterPath="$PROJECT_DIR$/testing/booking/templates/booking/booking.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/testing/booking/views.py" beforeDir="false" afterPath="$PROJECT_DIR$/testing/booking/views.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/testing/contact/form.py" beforeDir="false" afterPath="$PROJECT_DIR$/testing/contact/form.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/testing/contact/models.py" beforeDir="false" afterPath="$PROJECT_DIR$/testing/contact/models.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/testing/contact/templates/contact/contact_us.html" beforeDir="false" afterPath="$PROJECT_DIR$/testing/contact/templates/contact/contact_us.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/testing/contact/views.py" beforeDir="false" afterPath="$PROJECT_DIR$/testing/contact/views.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/testing/db.sqlite3" beforeDir="false" afterPath="$PROJECT_DIR$/testing/db.sqlite3" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/testing/foods/admin.py" beforeDir="false" afterPath="$PROJECT_DIR$/testing/foods/admin.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/testing/foods/templates/foods/menu.html" beforeDir="false" afterPath="$PROJECT_DIR$/testing/foods/templates/foods/menu.html" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/testing/index/templates/index/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/testing/index/templates/index/index.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/testing/index/templates/partials/_foods.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/testing/index/views.py" beforeDir="false" afterPath="$PROJECT_DIR$/testing/index/views.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/testing/static/css/bootstrap.min.css" beforeDir="false" afterPath="$PROJECT_DIR$/testing/static/css/bootstrap.min.css" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/testing/static/css/style.css" beforeDir="false" afterPath="$PROJECT_DIR$/testing/static/css/style.css" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/testing/static/js/main.js" beforeDir="false" afterPath="$PROJECT_DIR$/testing/static/js/main.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/testing/static/lib/bootstrap/css/bootstrap.rtl.css" beforeDir="false" afterPath="$PROJECT_DIR$/testing/static/lib/bootstrap/css/bootstrap.rtl.css" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/testing/team/models.py" beforeDir="false" afterPath="$PROJECT_DIR$/testing/team/models.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/testing/team/templates/team/team.html" beforeDir="false" afterPath="$PROJECT_DIR$/testing/team/templates/team/team.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/testing/templates/Base.html" beforeDir="false" afterPath="$PROJECT_DIR$/testing/templates/Base.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/testing/templates/partials/_footer.html" beforeDir="false" afterPath="$PROJECT_DIR$/testing/templates/partials/_footer.html" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/testing/templates/partials/_header.html" beforeDir="false" afterPath="$PROJECT_DIR$/testing/templates/partials/_header.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/testing/testing/settings.py" beforeDir="false" afterPath="$PROJECT_DIR$/testing/testing/settings.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -222,6 +186,7 @@
       <workItem from="1758390118346" duration="9266000" />
       <workItem from="1758447100148" duration="15317000" />
       <workItem from="1758477561311" duration="17031000" />
+      <workItem from="1758533342275" duration="2602000" />
     </task>
     <task id="LOCAL-00001" summary="first upload no change">
       <option name="closed" value="true" />
@@ -247,7 +212,23 @@
       <option name="project" value="LOCAL" />
       <updated>1758197317054</updated>
     </task>
-    <option name="localTasksCounter" value="4" />
+    <task id="LOCAL-00004" summary="chane something">
+      <option name="closed" value="true" />
+      <created>1758533530187</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1758533530187</updated>
+    </task>
+    <task id="LOCAL-00005" summary="chane something">
+      <option name="closed" value="true" />
+      <created>1758533555700</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1758533555700</updated>
+    </task>
+    <option name="localTasksCounter" value="6" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -268,7 +249,8 @@
     <MESSAGE value="first upload no change" />
     <MESSAGE value="fix some urls" />
     <MESSAGE value="add rate" />
-    <option name="LAST_COMMIT_MESSAGE" value="add rate" />
+    <MESSAGE value="chane something" />
+    <option name="LAST_COMMIT_MESSAGE" value="chane something" />
   </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
     <SUITE FILE_PATH="coverage/Resturant_simple$utilits.coverage" NAME="utilits Coverage Results" MODIFIED="1758464205415" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/testing/payment" />
